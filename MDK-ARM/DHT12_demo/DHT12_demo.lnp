@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"dht12_demo\startup_stm32f103xb.o"
+"dht12_demo\main.o"
+"dht12_demo\stm32f1xx_it.o"
+"dht12_demo\stm32f1xx_hal_msp.o"
+"dht12_demo\fonts.o"
+"dht12_demo\ssd1306.o"
+"dht12_demo\stm32f1xx_hal_gpio_ex.o"
+"dht12_demo\stm32f1xx_hal_i2c.o"
+"dht12_demo\stm32f1xx_hal.o"
+"dht12_demo\stm32f1xx_hal_rcc.o"
+"dht12_demo\stm32f1xx_hal_rcc_ex.o"
+"dht12_demo\stm32f1xx_hal_gpio.o"
+"dht12_demo\stm32f1xx_hal_dma.o"
+"dht12_demo\stm32f1xx_hal_cortex.o"
+"dht12_demo\stm32f1xx_hal_pwr.o"
+"dht12_demo\stm32f1xx_hal_flash.o"
+"dht12_demo\stm32f1xx_hal_flash_ex.o"
+"dht12_demo\stm32f1xx_hal_exti.o"
+"dht12_demo\stm32f1xx_hal_tim.o"
+"dht12_demo\stm32f1xx_hal_tim_ex.o"
+"dht12_demo\system_stm32f1xx.o"
+--strict --scatter "DHT12_demo\DHT12_demo.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "DHT12_demo.map" -o DHT12_demo\DHT12_demo.axf
